@@ -15,6 +15,8 @@ MirrorEmber 是一个关于 AI 角色、长期记忆与长篇叙事的个人实�
 | `CNAME` | 告诉 GitHub Pages 本仓库对应域名 `mirrorember.com`，**不要删除**，删了域名绑定会断开 |
 | `sitemap.xml` | 给搜索引擎的站点目录 |
 | `robots.txt` | 搜索引擎抓取规则，指向 sitemap |
+| `blog/` | 开发日志列表与文章 |
+| `feed.xml` | RSS 订阅源，新文章发布时同步加一条 item |
 | `README.md` | 本说明文件 |
 
 ## 部署方式
