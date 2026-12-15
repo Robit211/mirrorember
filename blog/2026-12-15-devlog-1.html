@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>站点上线：两个实验与一条博客 · MirrorEmber 开发日志</title>
+<meta name="description" content="MirrorEmber 开发日志第一期：存在之镜与火种未熄的现状、照片管理器本地语义搜索实测、后续路线。">
+<link rel="canonical" href="https://mirrorember.com/blog/2026-12-15-devlog-1.html">
+<style>
+:root{color-scheme:dark;--bg:#0d0f12;--panel:#15181d;--ink:#ece7dd;--muted:#a9a397;--ember:#e08a4c;--line:#2a2e35}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#2a1c12 0,transparent 60%),var(--bg);color:var(--ink);font-family:Georgia,"Noto Serif SC","Songti SC",serif;line-height:1.9}
+main{max-width:760px;margin:0 auto;padding:72px 24px 56px}
+.meta{letter-spacing:.25em;font-size:12px;color:var(--ember);text-transform:uppercase}
+h1{font-size:clamp(30px,5.5vw,44px);line-height:1.25;margin:16px 0 24px;font-weight:600}
+h2{font-size:24px;margin:44px 0 12px}
+p{margin:14px 0}ul{padding-left:1.2em}li{margin:8px 0}
+strong{color:#fff}a{color:var(--ember)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<p class="meta">2026-12-15 · 开发日志 #1</p>
+<h1>站点上线：两个实验与一条博客</h1>
+
+<p>MirrorEmber 上线了。这是一个个人实验站，记录两个围绕「记忆」的实验：本地运行的 AI 角色陪伴应用「存在之镜」，和百万字长篇叙事实验《火种未熄》。这条博客用来定期交代进展——方法与结果公开，私人数据留在本地机器上。</p>
+
+<h2>实验一：存在之镜</h2>
+<p>存在之镜是一个本地 Electron 应用：多角色灵魂系统、长期记忆、知识库、语音与 3D 形象通话，数据全部保存在本机，单用户、非商用。当前版本 5.4.0。</p>
+<p>这个阶段的结论是：<strong>不缺功能，缺收束</strong>。下一阶段冻结表面功能，先完成「生命闭环」——感知、评价、状态变化、意图、行动或沉默、观察后果、写入记忆、缓慢影响人格。主动消息要能回答「为什么是现在、为什么是这件事」，并受每日预算与安静时段约束；每条记忆标注来源、可信度与时效。重点是记得对，而不是记得多。</p>
+
+<h2>实验二：火种未熄</h2>
+<p>《火种未熄》是末日废土题材的长篇叙事实验：战术人形与因「火种计划」沉睡、如今苏醒的指挥官。目标不是让模型自由发挥，而是验证它能否在约束下持续写作：状态账本记录人物、资源与伏笔的变化，模型只能提出结构化修改、经校验后提交，不能悄悄改写过去。</p>
+<p>十章可行性测试已完成：正文约 2.8 万字，对话占比约 15%，附逐章状态账本与伏笔回收表。下一步在作者评分之后，决定对照实验或扩展到十万字。</p>
+
+<h2>周边工具：照片管理器的本地语义搜索</h2>
+<p>开源工具<a href="https://github.com/Robit211/photo-toolkit-src">照片管理器</a>已发布 v1.0.0。下一版计划加入本地语义搜索：用中文多模态模型 Chinese-CLIP 把照片编码成向量，之后可以用「海边日落」「夜晚的街道」这类内容词检索，照片不出本机。</p>
+<p>已在 CPU 环境完成可行性实测：单图编码约 0.5 秒，12 条中文查询 11 条首位命中。模型体积较大，将作为可选组件按需下载，不进安装包。进展在仓库 Issue 中跟踪。</p>
+
+<h2>接下来</h2>
+<ul>
+<li>存在之镜：生命闭环最小切片落地，旗舰角色真实运行一周验收。</li>
+<li>火种未熄：十章评分后决定对照或扩写，程序本体从数据模型与校验闸门开始。</li>
+<li>照片管理器：语义搜索本机速度与真实库质量验证后进入下一版。</li>
+<li>本站：开发日志持续更新，写作样本精选后发布。</li>
+</ul>
+
+<p>个人非商用实验，节奏不快，但每一步都有账本。</p>
+
+<footer>
+<p><a href="/blog/">← 开发日志</a> · <a href="/">首页</a> · 联系：<a href="mailto:stilldawn@mirrorember.com">stilldawn@mirrorember.com</a></p>
+</footer>
+</main>
+</body>
+</html>
